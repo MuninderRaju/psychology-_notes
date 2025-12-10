@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <title>TET Psychology Notes – Child Development & Pedagogy (Bilingual)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --bg: #f3f6ff;
+            --card-bg: #ffffff;
+            --accent: #3f51b5;
+            --accent-soft: #e8eaf6;
+            --text-main: #222;
+            --text-muted: #555;
+            --chip-bg: #e3f2fd;
+            --chip-text: #0d47a1;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+                Roboto, sans-serif;
+            background: radial-gradient(circle at top, #e3f2fd 0, #f3f6ff 40%, #f9fbff 100%);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .page-wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 12px 10px 60px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #303f9f, #1976d2);
+            color: #fff;
+            padding: 18px 16px 22px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            margin-bottom: 16px;
+        }
+
+        header h1 {
+            margin: 0 0 6px;
+            font-size: 1.6rem;
+        }
+
+        header p {
+            margin: 4px 0;
+            font-size: 0.95rem;
+            opacity: 0.95;
+        }
+
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 10px;
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            white-space: nowrap;
+        }
+
+        /* TOC */
+        .toc-wrapper {
+            position: sticky;
+            top: 0;
+            z-index: 5;
+            margin: 12px 0 18px;
+        }
+
+        .toc {
+            display: flex;
+            overflow-x: auto;
+            gap: 8px;
+            padding: 8px;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(6px);
+            border-radius: 999px;
+            box-shadow: 0 4px 10px rgba(63, 81, 181, 0.15);
+        }
+
+        .toc a {
+            text-decoration: none;
+            font-size: 0.8rem;
+            padding: 6px 10px;
+            border-radius: 999px;
+            border: 1px solid #c5cae9;
+            color: #283593;
+            background: #e8eaf6;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .toc a:hover {
+            background: #c5cae9;
+        }
+
+        /* Section / cards */
+        .section-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 14px 14px 16px;
+            margin-bottom: 14px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(63, 81, 181, 0.08);
+        }
+
+        .section-title {
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+            margin-bottom: 4px;
+        }
+
+        .section-title h2 {
+            margin: 0;
+            font-size: 1.1rem;
+            color: #283593;
+        }
+
+        .section-sub {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+
+        .chip-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 8px 0 10px;
+        }
+
+        .chip {
+            background: var(--chip-bg);
+            color: var(--chip-text);
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+
+        h3 {
+            font-size: 0.98rem;
+            margin: 10px 0 4px;
+            color: #303f9f;
+        }
+
+        p {
+            margin: 4px 0;
+            font-size: 0.9rem;
+        }
+
+        ul {
+            padding-left: 18px;
+            margin: 4px 0 6px;
+        }
+
+        li {
+            margin-bottom: 3px;
+            font-size: 0.9rem;
+        }
+
+        .en {
+            color: #1a237e;
+            font-size: 0.9rem;
+        }
+
+        .te {
+            color: #444;
+            font-size: 0.9rem;
+        }
+
+        .highlight {
+            background: #fff8e1;
+            border-left: 3px solid #ffb300;
+            padding: 6px 8px;
+            border-radius: 6px;
+            margin: 6px 0;
+            font-size: 0.86rem;
+        }
+
+        .exam-tip {
+            background: #e8f5e9;
+            border-left: 3px solid #43a047;
+        }
+
+        .table-simple {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 6px 0;
+            font-size: 0.88rem;
+        }
+
+        .table-simple th,
+        .table-simple td {
+            border: 1px solid #c5cae9;
+            padding: 6px 5px;
+            text-align: left;
+        }
+
+        .table-simple th {
+            background: #e8eaf6;
+            color: #1a237e;
+        }
+
+        /* Back to top button */
+        #backToTop {
+            position: fixed;
+            bottom: 16px;
+            right: 16px;
+            background: #3949ab;
+            color: #fff;
+            border: none;
+            border-radius: 999px;
+            padding: 8px 12px;
+            font-size: 0.8rem;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            display: none;
+            z-index: 10;
+        }
+
+        #backToTop:hover {
+            background: #283593;
+        }
+
+        footer {
+            margin-top: 24px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #555;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 16px;
+            padding: 10px;
+            border: 1px dashed #c5cae9;
+        }
+
+        @media (min-width: 768px) {
+            header h1 {
+                font-size: 1.9rem;
+            }
+            header p {
+                font-size: 1rem;
+            }
+            .page-wrapper {
+                padding: 18px 16px 70px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="page-wrapper">
+
+    <!-- HEADER -->
+    <header id="top">
+        <h1>TET Psychology Notes – Child Development &amp; Pedagogy</h1>
+        <p>జిల్లా / రాష్ట్ర స్థాయి TET, DSC పరీక్షలకు ఉపయోగపడే మనోవిజ్ఞాన (Child Development &amp; Pedagogy) నోట్స్ – తెలుగు + English</p>
+        <p>Quick revision + concept clarity కోసం రూపొందించిన క్లాస్ 1–8 పరిధి syllabus ఆధారంగా.</p>
+        <div class="badge-row">
+            <span class="badge">CDP / Psychology</span>
+            <span class="badge">Bilingual – Telugu &amp; English</span>
+            <span class="badge">TET • DSC • TRT</span>
+        </div>
+    </header>
+
+    <!-- TOC -->
+    <div class="toc-wrapper">
+        <nav class="toc">
+            <a href="#intro">Intro</a>
+            <a href="#growth">Growth &amp; Development</a>
+            <a href="#theories">Major Theories</a>
+            <a href="#learning">Learning Theories</a>
+            <a href="#intelligence">Intelligence</a>
+            <a href="#motivation">Motivation</a>
+            <a href="#differences">Individual Differences</a>
+            <a href="#inclusive">Inclusive Education</a>
+            <a href="#assessment">Assessment</a>
+            <a href="#tips">Exam Tips</a>
+        </nav>
+    </div>
+
+    <!-- 1. INTRO -->
+    <section id="intro" class="section-card">
+        <div class="section-title">
+            <h2>1. Educational Psychology / విద్యా మనోవిజ్ఞానం</h2>
+        </div>
+        <div class="section-sub">Basic ideas every TET aspirant must know</div>
+
+        <div class="chip-row">
+            <span class="chip">Child Development</span>
+            <span class="chip">Classroom Behaviour</span>
+            <span class="chip">Teaching–Learning</span>
+        </div>
+
+        <h3>1.1 Meaning &amp; Scope / భావం &amp; పరిధి</h3>
+        <ul>
+            <li>
+                <span class="en"><strong>Educational Psychology</strong> – Scientific study of how learners grow, think, feel and behave in educational settings.</span><br>
+                <span class="te">విద్యా మనోవిజ్ఞానం – పాఠశాల వాతావరణంలో విద్యార్థులు ఎలా <strong>అభివృద్ధి చెందుతారు, ఆలోచిస్తారు, నేర్చుకుంటారు</strong> అనే విషయాన్ని శాస్త్రీయంగా పరిశీలించే శాస్త్రం.</span>
+            </li>
+            <li>
+                <span class="en">Focus on learner, learning process, learning situation and evaluation.</span><br>
+                <span class="te">విద్యార్థి, అభ్యాస ప్రక్రియ, తరగతి వాతావరణం, మూల్యాంకనం – ఇవన్నీ దీని ముఖ్యాంశాలు.</span>
+            </li>
+        </ul>
+
+        <h3>1.2 Uses for Teachers / ఉపాధ్యాయునికి ఉపయోగాలు</h3>
+        <ul>
+            <li>
+                <span class="en">Helps teacher <strong>understand child behaviour</strong> &amp; needs.</span><br>
+                <span class="te">విద్యార్థుల ప్రవర్తన, అవసరాలు, భావాలను అర్థం చేసుకోవడానికి ఉపాధ్యాయునికి సహాయం చేస్తుంది.</span>
+            </li>
+            <li>
+                <span class="en">Helps in selecting suitable <strong>methods, aids and activities</strong>.</span><br>
+                <span class="te">సరైన బోధనా పద్ధతులు, ఉపకరణాలు, కార్యాచరణలు ఎంచుకోవడానికి మార్గదర్శకం.</span>
+            </li>
+            <li>
+                <span class="en">Helps in <strong>guidance, counselling, classroom management</strong>.</span><br>
+                <span class="te">Guidance, Counselling, తరగతి నిర్వహణ (Classroom Management) లో కూడా మనోవిజ్ఞానం సహకరిస్తుంది.</span>
+            </li>
+        </ul>
+
+        <div class="highlight">
+            <strong>EXAM POINT:</strong> “Educational Psychology mainly deals with…” అనే ప్రశ్న వస్తే – learner, learning process, learning situation, teacher behaviour – అన్నీ options లో ఉన్నవి “All the above”గా correct option అవుతుంది.
+        </div>
+    </section>
+
+    <!-- 2. GROWTH & DEVELOPMENT -->
+    <section id="growth" class="section-card">
+        <div class="section-title">
+            <h2>2. Growth &amp; Development / వృద్ధి &amp; వికాసం</h2>
+        </div>
+        <div class="section-sub">Physical, mental, social &amp; emotional development of child</div>
+
+        <h3>2.1 Growth vs Development / వృద్ధి – వికాసం మధ్య తేడా</h3>
+        <table class="table-simple">
+            <tr>
+                <th>Growth (వృద్ధి)</th>
+                <th>Development (వికాసం)</th>
+            </tr>
+            <tr>
+                <td>
+                    <span class="en">Quantitative – increase in size (height, weight).</span><br>
+                    <span class="te">సంఖ్యాత్మక మార్పు – పొడవు, బరువు లాంటి శరీర పరిమాణాల పెరుగుదల.</span>
+                </td>
+                <td>
+                    <span class="en">Qualitative – change in functions &amp; abilities.</span><br>
+                    <span class="te">గుణాత్మక మార్పు – ఆలోచనా పటిమ, సామాజిక నైపుణ్యాలు, భావోద్వేగ పరిపక్వత.</span>
+                </td>
+            </tr>
+            <tr>
+                <td>Stops after a certain age. / ఒక దశ తర్వాత ఆగిపోతుంది.</td>
+                <td>Continues throughout life. / జీవితాంతం కొనసాగుతుంది.</td>
+            </tr>
+        </table>
+
+        <h3>2.2 Principles of Development / వికాస సూత్రాలు</h3>
+        <ul>
+            <li>
+                <span class="en">Development is <strong>continuous</strong>.</span><br>
+                <span class="te">వికాసం పుట్టుక నుండి మరణం వరకు <strong>నిరంతరం</strong> కొనసాగుతుంది.</span>
+            </li>
+            <li>
+                <span class="en">Proceeds from <strong>general to specific</strong> responses.</span><br>
+                <span class="te">మొదట సాధారణ ప్రతిక్రియలు, తరువాత ప్రత్యేక ప్రతిక్రియలుగా మారుతాయి.</span>
+            </li>
+            <li>
+                <span class="en">Cephalocaudal and proximodistal direction.</span><br>
+                <span class="te">తల నుంచి కాళ్ల దాకా, శరీర కేంద్రం నుంచి అవయవాల వైపు అభివృద్ధి జరుగుతుంది.</span>
+            </li>
+            <li>
+                <span class="en">Rate of development is <strong>different</strong> for each child.</span><br>
+                <span class="te">ప్రతి పిల్లవాడి వికాసం వేగం ఒకలా ఉండదు – Individual differences.</span>
+            </li>
+        </ul>
+
+        <div class="highlight">
+            <strong>EXAM POINT:</strong> “Development follows a cephalocaudal pattern” – అంటే “తల నుంచి కాళ్ల వైపు” అనే option గుర్తుపెట్టుకోవాలి.
+        </div>
+    </section>
+
+    <!-- 3. MAJOR THEORIES -->
+    <section id="theories" class="section-card">
+        <div class="section-title">
+            <h2>3. Major Development Theories / ప్రధాన వికాస సిద్ధాంతాలు</h2>
+        </div>
+
+        <h3>3.1 Piaget – Cognitive Development / జ్ఞాన వికాసం</h3>
+        <p class="en"><strong>Jean Piaget</strong> explained how children think and reason at different ages.</p>
+        <p class="te">పియాజే పిల్లల ఆలోచనా విధానం వయస్సు మారుతున్న కొద్దీ ఎలా మారుతుందో వివరించాడు.</p>
+
+        <table class="table-simple">
+            <tr>
+                <th>Stage</th>
+                <th>Age</th>
+                <th>Key Features (English + Telugu)</th>
+            </tr>
+            <tr>
+                <td>Sensorimotor</td>
+                <td>0–2 yrs</td>
+                <td>
+                    Uses senses &amp; motor actions; object permanence develops.<br>
+                    ఇంద్రియాలు, కదలికల ద్వారా ప్రపంచాన్ని తెలుసుకుంటాడు; <strong>వస్తువు కనబడకపోయినా ఉందనే భావన</strong> (Object Permanence) ఏర్పడుతుంది.
+                </td>
+            </tr>
+            <tr>
+                <td>Pre-operational</td>
+                <td>2–7 yrs</td>
+                <td>
+                    Symbolic thinking, language grows; egocentrism. <br>
+                    <strong>చిహ్నాలు, భాష</strong> ద్వారా ఆలోచన; పిల్లాడు తన కోణం నుంచే ఆలోచించే దశ (Egocentric).
+                </td>
+            </tr>
+            <tr>
+                <td>Concrete Operational</td>
+                <td>7–11 yrs</td>
+                <td>
+                    Logical thinking about concrete objects; conservation concept. <br>
+                    గణితం, శాస్త్రం లాంటి విషయాలను <strong>వాస్తవ వస్తువులపై ఆధారపడి</strong> తర్కబద్ధంగా ఆలోచిస్తాడు; సమపరిక్ష (Conservation) భావం ఏర్పడుతుంది.
+                </td>
+            </tr>
+            <tr>
+                <td>Formal Operational</td>
+                <td>11+ yrs</td>
+                <td>
+                    Abstract, hypothetical reasoning. <br>
+                    <strong>అమూర్త భావాలు, ఊహాత్మక ఆలోచన</strong> చేయగల దశ.
+                </td>
+            </tr>
+        </table>
+
+        <div class="highlight exam-tip">
+            <strong>Teacher Implication / ఉపాధ్యాయునికి సూచన:</strong>
+            Concrete stage పిల్లలకి hands-on activities, lab, manipulatives ఇవ్వాలి. Formal stage వారు projects, problem solving చేయగలరు.
+        </div>
+
+        <h3>3.2 Vygotsky – Social Constructivism / సామాజిక నిర్మాణవాదం</h3>
+        <ul>
+            <li>
+                <span class="en"><strong>Learning is social first, then individual.</strong></span><br>
+                <span class="te">ముందుగా సమాజం (teacher, peers, parents) తో సంభాషణల్లో నేర్చుకుని, తరువాత అంతర్ముఖంగా (individual) స్థిరపడుతుంది.</span>
+            </li>
+            <li>
+                <span class="en">Zone of Proximal Development (ZPD) – gap between what child can do alone &amp; with help.</span><br>
+                <span class="te">పిల్లవాడు ఒంటరిగానే చేయగలిగేది – సహాయం తో చేయగలిగేది మధ్య ఉన్న అంతరాన్ని <strong>ZPD</strong> అంటారు.</span>
+            </li>
+            <li>
+                <span class="en"><strong>Scaffolding</strong> – temporary support given by teacher/peer till learner becomes independent.</span><br>
+                <span class="te">ఉపాధ్యాయుడు, సహ విద్యార్థి ఇచ్చే తాత్కాలిక సహాయం – పిల్లవాడు స్వతంత్రంగా చేయగలిగే వరకూ – దీనినే స్కాఫోల్డింగ్ అంటారు.</span>
+            </li>
+        </ul>
+
+        <h3>3.3 Kohlberg – Moral Development / నైతిక వికాసం</h3>
+        <ul>
+            <li>
+                <span class="en">Three levels: <strong>Pre-conventional, Conventional, Post-conventional</strong>.</span><br>
+                <span class="te">మూడు స్థాయిలు – <strong>ప్రాథమిక (శిక్ష–బహుమతి ఆధారంగా)</strong>, <strong>సాంప్రదాయ (సమాజ నియమాలు)</strong>, <strong>పోస్టు–కన్వెన్షనల్ (మూల్యాధారిత)</strong>.</span>
+            </li>
+            <li>
+                <span class="en">School children generally fall in Conventional level.</span><br>
+                <span class="te">పాఠశాల పిల్లలు ఎక్కువగా “ఇతరులు ఏమనుకుంటారు?” అనే దృష్టితో – సాంప్రదాయ స్థాయిలో ఉంటారు.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 4. LEARNING THEORIES -->
+    <section id="learning" class="section-card">
+        <div class="section-title">
+            <h2>4. Learning Theories / నేర్చుకునే సిద్ధాంతాలు</h2>
+        </div>
+
+        <h3>4.1 Meaning of Learning / అభ్యాస భావం</h3>
+        <ul>
+            <li>
+                <span class="en"><strong>Learning</strong> – relatively permanent change in behaviour or performance due to experience &amp; practice.</span><br>
+                <span class="te">అభ్యాసం – అనుభవం, సాధన వల్ల ప్రవర్తనలో వచ్చే సుస్థిర మార్పు.</span>
+            </li>
+            <li>
+                <span class="en">Not all changes are learning – e.g., fatigue, illness, maturation.</span><br>
+                <span class="te">అలసట, అనారోగ్యం, శారీరక పరిపక్వత వలన వచ్చే మార్పులు అభ్యాసం కాకూడదు.</span>
+            </li>
+        </ul>
+
+        <h3>4.2 Behaviouristic Theories / ప్రవర్తనా సిద్ధాంతాలు</h3>
+        <h4 class="en">4.2.1 Thorndike – Trial &amp; Error Learning</h4>
+        <ul>
+            <li>
+                <span class="en">Learning by trying different responses and selecting successful one.</span><br>
+                <span class="te">చాలా ప్రయత్నాల్లో తప్పులు చేస్తూ, చివరికి సరైన ప్రతిస్పందనను కనుగొనే ప్రక్రియ – Trial &amp; Error.</span>
+            </li>
+            <li>
+                <span class="en">Laws: Law of Readiness, Law of Exercise, Law of Effect.</span><br>
+                <span class="te">త్రివిధ సూత్రాలు – సిద్ధత సూత్రం, సాధన సూత్రం, ఫలిత సూత్రం.</span>
+            </li>
+        </ul>
+
+        <h4 class="en">4.2.2 Pavlov – Classical Conditioning</h4>
+        <ul>
+            <li>
+                <span class="en">Association between <strong>neutral stimulus</strong> &amp; <strong>natural stimulus</strong> – dog &amp; bell experiment.</span><br>
+                <span class="te">ఉదాసీన ప్రేరక (గంట) ను సహజ ప్రేరక (ఆహారం) తో అనుసంధానించడం – కుక్కపై bell–salivation ప్రయోగం.</span>
+            </li>
+            <li>
+                <span class="en">Useful in forming good habits &amp; removing fears.</span><br>
+                <span class="te">శుభ అలవాట్లు ఏర్పరచడం, భయాలు తొలగించడం వంటి పనుల్లో ఉపాధ్యాయుడు ఉపయోగించుకోవచ్చు.</span>
+            </li>
+        </ul>
+
+        <h4 class="en">4.2.3 Skinner – Operant Conditioning</h4>
+        <ul>
+            <li>
+                <span class="en">Behaviour is shaped by its consequences – reinforcement &amp; punishment.</span><br>
+                <span class="te">ప్రవర్తనకు వచ్చే <strong>బలపరిచే ఫలితం, శిక్ష</strong>ల ద్వారా ప్రవర్తన ఆకృతికల్పితమవుతుంది.</span>
+            </li>
+            <li>
+                <span class="en">Positive reinforcement – reward; Negative reinforcement – removal of unpleasant thing.</span><br>
+                <span class="te">పాజిటివ్ – బహుమతి; నెగటివ్ – కష్టాన్ని తొలగించడం ద్వారా ప్రోత్సాహం.</span>
+            </li>
+            <li>
+                <span class="en">Programmed learning, teaching machines are applications.</span><br>
+                <span class="te">ప్రోగ్రామ్‌డ్ ఇన్‌స్ట్రక్షన్, టిచింగ్ మెషీన్స్ – స్కిన్నర్ సిద్ధాంతం ఆధారంగా.</span>
+            </li>
+        </ul>
+
+        <h3>4.3 Cognitive &amp; Constructivist Views / గాఢమైన ఆలోచనా సిద్ధాంతాలు</h3>
+        <ul>
+            <li>
+                <span class="en"><strong>Bruner – Discovery learning</strong>: students should discover principles by themselves.</span><br>
+                <span class="te">బ్రునర్ – Discovery learning: విద్యార్థులు నిబంధన, సూత్రాలను స్వయంగా కనుగొనేలా అవకాశం ఇవ్వాలి.</span>
+            </li>
+            <li>
+                <span class="en"><strong>Bandura – Social learning</strong>: learning by observing models (role models).</span><br>
+                <span class="te">బండూరా – Social learning: ఇతరులను గమనించడం ద్వారా నేర్చుకోవడం – role model teacher చాలా ముఖ్యమైనది.</span>
+            </li>
+            <li>
+                <span class="en">Constructivism – learner actively constructs knowledge; teacher as facilitator.</span><br>
+                <span class="te">నిర్మాణవాదం – జ్ఞానాన్ని విద్యార్థి స్వయంగా నిర్మించుకుంటాడు; ఉపాధ్యాయుడు మార్గనిర్దేశకుడు (facilitator).</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 5. INTELLIGENCE -->
+    <section id="intelligence" class="section-card">
+        <div class="section-title">
+            <h2>5. Intelligence &amp; Creativity / మేధస్సు &amp; సృజనాత్మకత</h2>
+        </div>
+
+        <h3>5.1 Intelligence / మేధస్సు</h3>
+        <ul>
+            <li>
+                <span class="en">Ability to <strong>learn, adjust and solve problems</strong>.</span><br>
+                <span class="te">తన పరిసరాలకు సరిపోయేలా నేర్చుకుని, సమస్యలను పరిష్కరించే సామర్థ్యాన్ని మేధస్సు అంటారు.</span>
+            </li>
+            <li>
+                <span class="en">Spearman – two factor theory (g &amp; s).</span><br>
+                <span class="te">స్పీర్‌మన్ గ రెండు కారక సిద్ధాంతం – సామాన్య గుణకం (g), ప్రత్యేక గుణకం (s).</span>
+            </li>
+            <li>
+                <span class="en">Gardner – Multiple Intelligences (8 types).</span><br>
+                <span class="te">గార్డ్నర్ – Multiple Intelligences – భాషా, లాజికల్, విజువల్, సంగీత, శారీరక, అంతర వ్యక్తిక, ఆత్మపరిశీలన, సహజ – ఎనిమిది రకాల మేధస్సులు.</span>
+            </li>
+        </ul>
+
+        <h3>5.2 Creativity / సృజనాత్మకత</h3>
+        <ul>
+            <li>
+                <span class="en">Ability to produce <strong>new, original and useful ideas</strong>.</span><br>
+                <span class="te">కొత్త, వినూత్న, ప్రయోజనకరమైన ఆలోచనలు పుట్టే సామర్థ్యమే సృజనాత్మకత.</span>
+            </li>
+            <li>
+                <span class="en">Divergent thinking, imagination are important.</span><br>
+                <span class="te">విభిన్న దర్సన (Divergent thinking), ఊహాశక్తి – creative child లక్షణాలు.</span>
+            </li>
+            <li>
+                <span class="en">Teacher should provide open-ended questions, projects, art work.</span><br>
+                <span class="te">ఓపెన్ ఎండ్ ప్రశ్నలు, ప్రాజెక్టులు, కళా కార్యకలాపాలు – సృజనాత్మకత పెంచే మార్గాలు.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 6. MOTIVATION -->
+    <section id="motivation" class="section-card">
+        <div class="section-title">
+            <h2>6. Motivation &amp; Classroom Learning / ప్రేరణ &amp; తరగతి అభ్యాసం</h2>
+        </div>
+
+        <h3>6.1 Meaning / భావం</h3>
+        <ul>
+            <li>
+                <span class="en"><strong>Motivation</strong> – internal or external force which energises and directs behaviour.</span><br>
+                <span class="te">ప్రేరణ – మనసులోనో, బయట నుంచో వచ్చే శక్తి – ఇది విద్యార్థిని ఏదో పని చేయడానికి ఉత్సాహపరుస్తుంది, దిశనిస్తుంది.</span>
+            </li>
+            <li>
+                <span class="en">Types – intrinsic (from within), extrinsic (rewards, marks).</span><br>
+                <span class="te">రకాలు – అంతర్ముఖ ప్రేరణ (కుతూహలం, ఆసక్తి), బాహ్య ప్రేరణ (బహుమతి, మార్కులు).</span>
+            </li>
+        </ul>
+
+        <h3>6.2 Maslow’s Hierarchy of Needs / అవసరాల హిరార్కీ</h3>
+        <ul>
+            <li class="en">Physiological → Safety → Love &amp; Belonging → Esteem → Self-actualisation.</li>
+            <li class="te">భౌతిక అవసరాలు → రక్షణ → ప్రేమ, సమూహం → గౌరవం → ఆత్మసాక్షాత్కారం.  
+                పాఠశాలలో ఆకలిగా ఉన్న, భయం ఉన్న పిల్లవాడి higher learning సాధ్యం కాదు.</li>
+        </ul>
+
+        <div class="highlight exam-tip">
+            <strong>Teacher Use:</strong> Appreciation words (Very good, Nice attempt), displaying student work, giving responsibility – ఇవన్నీ motivation పెంచుతాయి. TET ప్రశ్నల్లో ఎక్కువగా application గా అడుగుతారు.
+        </div>
+    </section>
+
+    <!-- 7. INDIVIDUAL DIFFERENCES -->
+    <section id="differences" class="section-card">
+        <div class="section-title">
+            <h2>7. Individual Differences &amp; Adjustment / వ్యక్తిగత తేడాలు</h2>
+        </div>
+
+        <ul>
+            <li>
+                <span class="en">Children differ in intelligence, interests, aptitudes, socio-economic background, language.</span><br>
+                <span class="te">పిల్లలలో మేధస్సు, ఆసక్తులు, ప్రతిభ, కుటుంబ నేపథ్యం, భాష – అన్నింట్లో తేడాలు ఉంటాయి.</span>
+            </li>
+            <li>
+                <span class="en">Teacher should use <strong>multi-level, multi-method</strong> teaching.</span><br>
+                <span class="te">అందరికీ ఒకే పద్ధతి కాదు; భిన్నమైన కార్యకలాపాలు, group work, peer tutoring ఉపయోగించాలి.</span>
+            </li>
+            <li>
+                <span class="en">Slow learners – need more time, repetition &amp; support.</span><br>
+                <span class="te">స్లో లెర్నర్స్ కి ఎక్కువ సమయం, ప్రదర్శనలు, అలవాటు drill అవసరం.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 8. INCLUSIVE EDUCATION -->
+    <section id="inclusive" class="section-card">
+        <div class="section-title">
+            <h2>8. Inclusive Education / సమగ్ర విద్య</h2>
+        </div>
+
+        <ul>
+            <li>
+                <span class="en">Education for <strong>all children</strong> in the same school, same classroom as far as possible.</span><br>
+                <span class="te">అన్ని పిల్లలూ – వికలాంగులు, పేదలు, బాలికలు – వీరందరూ సాధ్యమైనంతవరకు <strong>ఒకే పాఠశాలలో, ఒకే తరగతి గదిలో</strong> నేర్చుకోవడం సమగ్ర విద్య.</span>
+            </li>
+            <li>
+                <span class="en">Based on <strong>Right to Education Act (RTE-2009)</strong> &amp; RPwD Act.</span><br>
+                <span class="te">RTE–2009, RPwD చట్టాల ప్రకారం “Education is a right, not charity”.</span>
+            </li>
+            <li>
+                <span class="en">Teacher roles – accept diversity, use TLM, pair work, remedial teaching.</span><br>
+                <span class="te">వైవిధ్యాన్ని అంగీకరించడం, TLM వాడటం, జంటలుగా పని చేయించడం, ప్రత్యేక బలహీనులకి remedial teaching ఇవ్వడం.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 9. ASSESSMENT -->
+    <section id="assessment" class="section-card">
+        <div class="section-title">
+            <h2>9. Assessment &amp; Evaluation / మూల్యాంకనం</h2>
+        </div>
+
+        <h3>9.1 Formative &amp; Summative / నిరంతర &amp; తుద మూల్యాంకనం</h3>
+        <ul>
+            <li>
+                <span class="en"><strong>Formative Assessment (FA)</strong> – assessment for learning, done during teaching.</span><br>
+                <span class="te">FA – బోధన జరుగుతున్నప్పుడు విద్యార్థి ఎలా నేర్చుకుంటున్నాడో తెలుసుకోవడానికి చేసే మూల్యాంకనం.</span>
+            </li>
+            <li>
+                <span class="en"><strong>Summative Assessment (SA)</strong> – assessment of learning, at end of term.</span><br>
+                <span class="te">SA – term / academic year చివర్లో, మొత్తం నేర్చుకున్నదాన్ని పరీక్షించే విధానం.</span>
+            </li>
+        </ul>
+
+        <h3>9.2 Characteristics of Good Test / మంచి పరీక్ష లక్షణాలు</h3>
+        <ul>
+            <li>
+                <span class="en">Validity, Reliability, Objectivity, Usability.</span><br>
+                <span class="te">Validity (సరితూగుదల), Reliability (నిర్వహణ స్థిరత్వం), Objectivity (పక్షపాత రాహిత్యం), Usability (వాడుక సౌలభ్యం).</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 10. EXAM TIPS -->
+    <section id="tips" class="section-card">
+        <div class="section-title">
+            <h2>10. TET Psychology – Exam Tips / పరీక్షా సూచనలు</h2>
+        </div>
+
+        <ul>
+            <li>
+                <span class="en">Most questions are <strong>application based</strong>. Read stem carefully, identify theory &amp; apply.</span><br>
+                <span class="te">ప్రశ్న majority application ఆధారంగా ఉంటుంది. Theory name గుర్తుపెట్టుకోవడం కంటే, classroom situation కి ఎవరి సిద్ధాంతం సరిపోతుందో గుర్తించండి.</span>
+            </li>
+            <li>
+                <span class="en">Keep a small notebook topic wise: Development, Learning, Intelligence, Motivation, Inclusive etc.</span><br>
+                <span class="te">ప్రతి unit కోసం చిన్న notebook – ఒక్కో పేజీలో key points, diagrams (Piaget stages, Maslow pyramid) గీయితే గుర్తు బాగా ఉంటుంది.</span>
+            </li>
+        </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        Prepared &amp; Designed by <strong>A Muninder Raju</strong>,  
+        <span>GHM ZPHS CHINCHOLI B, Nirmal Dist</span><br>
+        Email: <strong>muninderadluri@gmail.com</strong>
+    </footer>
+</div>
+
+<button id="backToTop" type="button">↑ Top</button>
+
+<script>
+    // Back to top button
+    const btn = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+        if (window.scrollY > 200) {
+            btn.style.display = "block";
+        } else {
+            btn.style.display = "none";
+        }
+    });
+    btn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+</script>
+</body>
+</html>
